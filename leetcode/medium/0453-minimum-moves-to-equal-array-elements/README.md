@@ -12,6 +12,8 @@ In one move, you must increment `n - 1` elements of the array by 1.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -42,9 +44,9 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 96.56%)  
-**Memory:** 46.5 MB (beats 87.14%)  
-**Submitted:** 2026-11-08T07:19:55.500Z  
+**Runtime:** 2 ms (beats 96.60%)  
+**Memory:** 46.9 MB (beats 43.40%)  
+**Submitted:** 2026-11-29T13:22:13.626Z  
 
 ```java
 class Solution {
