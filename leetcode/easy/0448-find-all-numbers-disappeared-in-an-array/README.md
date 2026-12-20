@@ -41,9 +41,9 @@ Output: [2]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.2 MB  
-**Submitted:** 2026-12-20T08:02:53.207Z  
+**Runtime:** 20 ms (beats 32.09%)  
+**Memory:** 74.1 MB (beats 9.21%)  
+**Submitted:** 2026-12-20T08:03:00.789Z  
 
 ```java
 
@@ -53,20 +53,17 @@ class Solution {
     public List<Integer> findDisappearedNumbers(int[] nums) {
 
         List<Integer> result = new ArrayList<>();
+        HashSet<Integer> set = new HashSet<>();
 
+        // Store all existing numbers
+        for (int num : nums) {
+            set.add(num);
+        }
+
+        // Find missing numbers
         for (int i = 1; i <= nums.length; i++) {
 
-            boolean found = false;
-
-            for (int j = 0; j < nums.length; j++) {
-
-                if (nums[j] == i) {
-                    found = true;
-                    break;
-                }
-            }
-
-            if (!found) {
+            if (!set.contains(i)) {
                 result.add(i);
             }
         }
