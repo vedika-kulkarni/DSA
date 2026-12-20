@@ -5,20 +5,17 @@ class Solution {
     public List<Integer> findDisappearedNumbers(int[] nums) {
 
         List<Integer> result = new ArrayList<>();
+        HashSet<Integer> set = new HashSet<>();
 
+        // Store all existing numbers
+        for (int num : nums) {
+            set.add(num);
+        }
+
+        // Find missing numbers
         for (int i = 1; i <= nums.length; i++) {
 
-            boolean found = false;
-
-            for (int j = 0; j < nums.length; j++) {
-
-                if (nums[j] == i) {
-                    found = true;
-                    break;
-                }
-            }
-
-            if (!found) {
+            if (!set.contains(i)) {
                 result.add(i);
             }
         }
